@@ -1,0 +1,45 @@
+body{
+    font-family: 'Century Gothic', 'sans-serif';
+    text-align: center;
+    background-color: #FCE4EC;
+}
+header, footer{
+    background-color: #880e4f;
+    color: white;
+    padding: 10px;
+    letter-spacing: 20px;
+}
+.lewa{
+    width: 50%;
+    height: 600px;
+    overflow: auto;
+    float: left;
+}
+.prawa{
+    background-color: #880e4f;
+    color: white;
+    width: 40%;
+    height: 500px;
+    margin: 35px;
+    box-shadow: 10px 10px 15px dimgray;
+    float: left;
+}
+table{
+    margin: auto;
+    width: 70%;
+}
+input, select, button{
+    margin: 5px;
+    width: 70%;
+}
+tr:hover{
+    background-color: #f8bbd0;
+}
+footer{
+    clear: both;
+}
+main {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+}

@@ -1,0 +1,3 @@
+SELECT kod, nazwa, cena FROM kursy ORDER BY cena ASC;
+SELECT * FROM kursy;
+INSERT INTO uczestnicy (imie, nazwisko, wiek) VALUES ('Tadeusz', 'Wysocki', 36);
